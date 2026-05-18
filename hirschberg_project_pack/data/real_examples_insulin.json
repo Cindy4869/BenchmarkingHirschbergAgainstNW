@@ -1,0 +1,49 @@
+{
+  "description": "Real insulin protein examples from UniProt for demonstration/validation in the Hirschberg vs. Needleman-Wunsch project.",
+  "examples": [
+    {
+      "accession": "P01308",
+      "entry_name": "INS_HUMAN",
+      "protein_name": "Insulin",
+      "organism": "Homo sapiens",
+      "gene": "INS",
+      "sequence": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+      "length": 110
+    },
+    {
+      "accession": "P01317",
+      "entry_name": "INS_BOVIN",
+      "protein_name": "Insulin",
+      "organism": "Bos taurus",
+      "gene": "INS",
+      "sequence": "MALWTRLRPLLALLALWPPPPARAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREVEGPQVGALELAGGPGAGGLEGPPQKRGIVEQCCASVCSLYQLENYCN",
+      "length": 105
+    },
+    {
+      "accession": "P01315",
+      "entry_name": "INS_PIG",
+      "protein_name": "Insulin",
+      "organism": "Sus scrofa",
+      "gene": "INS",
+      "sequence": "MALWTRLLPLLALLALWAPAPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREAENPQAGAVELGGGLGGLQALALEGPPQKRGIVEQCCTSICSLYQLENYCN",
+      "length": 108
+    }
+  ],
+  "suggested_pairs": [
+    {
+      "name": "human_vs_pig_insulin",
+      "seq1_id": "P01308",
+      "seq2_id": "P01315"
+    },
+    {
+      "name": "human_vs_bovine_insulin",
+      "seq1_id": "P01308",
+      "seq2_id": "P01317"
+    },
+    {
+      "name": "pig_vs_bovine_insulin",
+      "seq1_id": "P01315",
+      "seq2_id": "P01317"
+    }
+  ]
+}

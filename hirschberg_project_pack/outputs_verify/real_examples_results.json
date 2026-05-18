@@ -1,0 +1,53 @@
+[
+  {
+    "name": "human_vs_pig_insulin",
+    "seq1_id": "P01308",
+    "seq2_id": "P01315",
+    "seq1_label": "Homo sapiens",
+    "seq2_label": "Sus scrofa",
+    "len_x": 110,
+    "len_y": 108,
+    "nw_score": 80,
+    "hz_score": 80,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true,
+    "alignment_length": 110,
+    "hirschberg_aligned_x": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+    "hirschberg_aligned_y": "MALWTRLLPLLALLALWAPAPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREAENPQAGAVELGGGLG-G-LQALALEGPPQKRGIVEQCCTSICSLYQLENYCN"
+  },
+  {
+    "name": "human_vs_bovine_insulin",
+    "seq1_id": "P01308",
+    "seq2_id": "P01317",
+    "seq1_label": "Homo sapiens",
+    "seq2_label": "Bos taurus",
+    "len_x": 110,
+    "len_y": 105,
+    "nw_score": 66,
+    "hz_score": 66,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true,
+    "alignment_length": 110,
+    "hirschberg_aligned_x": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+    "hirschberg_aligned_y": "MALWTRLRPLLALLALWPPPPARAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREVEGPQVGALELAGGPGAG-----GLEGPPQKRGIVEQCCASVCSLYQLENYCN"
+  },
+  {
+    "name": "pig_vs_bovine_insulin",
+    "seq1_id": "P01315",
+    "seq2_id": "P01317",
+    "seq1_label": "Sus scrofa",
+    "seq2_label": "Bos taurus",
+    "len_x": 108,
+    "len_y": 105,
+    "nw_score": 74,
+    "hz_score": 74,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true,
+    "alignment_length": 108,
+    "hirschberg_aligned_x": "MALWTRLLPLLALLALWAPAPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREAENPQAGAVELGGGLGGLQALALEGPPQKRGIVEQCCTSICSLYQLENYCN",
+    "hirschberg_aligned_y": "MALWTRLRPLLALLALWPPPPARAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREVEGPQVGALELAGG-PG--AGGLEGPPQKRGIVEQCCASVCSLYQLENYCN"
+  }
+]

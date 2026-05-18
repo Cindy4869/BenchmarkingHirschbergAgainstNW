@@ -1,0 +1,52 @@
+[
+  {
+    "name": "toy1",
+    "len_x": 5,
+    "len_y": 4,
+    "nw_score": 3,
+    "hz_score": 3,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true
+  },
+  {
+    "name": "toy2",
+    "len_x": 7,
+    "len_y": 7,
+    "nw_score": 0,
+    "hz_score": 0,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true
+  },
+  {
+    "name": "toy3",
+    "len_x": 8,
+    "len_y": 5,
+    "nw_score": 0,
+    "hz_score": 0,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true
+  },
+  {
+    "name": "real_like1",
+    "len_x": 10,
+    "len_y": 10,
+    "nw_score": 8,
+    "hz_score": 8,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true
+  },
+  {
+    "name": "real_like2",
+    "len_x": 9,
+    "len_y": 9,
+    "nw_score": 7,
+    "hz_score": 7,
+    "same_score": true,
+    "nw_valid": true,
+    "hz_valid": true
+  }
+]
